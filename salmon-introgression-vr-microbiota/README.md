@@ -60,7 +60,7 @@ All figures and tables are saved to `outputs/figures/` and `outputs/tables/`.
 
 ## Citation
 
-[Add once published]
+
 
 ## Contact
 
