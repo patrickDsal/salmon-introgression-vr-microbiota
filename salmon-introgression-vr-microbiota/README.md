@@ -1,6 +1,6 @@
 # Domestication reduces seasonal metabolic plasticity and alters gut microbiota in Atlantic salmon
 
-Analysis code for: [Author names], [Journal — under review]
+Schaal et al.
 
 ---
 
